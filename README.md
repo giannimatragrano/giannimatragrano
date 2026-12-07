@@ -23,4 +23,9 @@ i'm 17 dont be weird pls #thanks
 
 <a href="https://rentry.co/wpn" target="_blank">rentry</a>     <a href="https://misterpuzzles.atabook.org" target="_blank">ata</a>
   <div align="center">
+            
+<img width="95" height="51" alt="tumblr_feef527440a5bde4e6d88a2fb813fd7d_9561d083_100" src="https://github.com/user-attachments/assets/617f41a4-62e3-41e5-81b2-ab7f31cb7a4e" />
+<img width="99" height="56" alt="tumblr_9b818cf6ebaab09d029a1825240a9d14_a9ca4ec5_100" src="https://github.com/user-attachments/assets/c90e287d-aaac-4657-b4b3-56f46c1d14f1" />
+<img width="101" height="57" alt="tumblr_0b071c7a44ab98548d11c1bac6bdcc72_e1fcb672_250" src="https://github.com/user-attachments/assets/f5f77792-811d-4298-b977-fae123067db5" />
+
 
