@@ -6,8 +6,7 @@
 heavy cudcomf
 <div align="center">
       
-i'm 17 dont be weird pls #thanks
-  
+i really like gianni matragrano  
   <div align="center">
     
 
