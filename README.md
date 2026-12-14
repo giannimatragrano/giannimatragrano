@@ -20,7 +20,7 @@ i really like gianni matragrano
   <div align="center"> 
 <a href="https://colormytree.me/2026/01KCZ8N2RTMBHVP5ASGVYYAQJ7" target="_blank">COLOR MY TREE</a>    
 
-<a href="https://rentry.co/wpn" target="_blank">rentry</a>     <a href="https://misterpuzzles.atabook.org" target="_blank">ata</a>
+<a href="https://rentry.co/misterwpnz" target="_blank">rentry</a>     <a href="https://misterpuzzles.atabook.org" target="_blank">ata</a>
   <div align="center">
             
 <img width="95" height="51" alt="tumblr_feef527440a5bde4e6d88a2fb813fd7d_9561d083_100" src="https://github.com/user-attachments/assets/617f41a4-62e3-41e5-81b2-ab7f31cb7a4e" />
